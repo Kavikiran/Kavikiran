@@ -54,4 +54,4 @@
   <!---->
 </div>
 
-<p align="center"><sub>kavikiran ·</sub></p>
+<p align="center"><sub>~ kavikiran ~</sub></p>
